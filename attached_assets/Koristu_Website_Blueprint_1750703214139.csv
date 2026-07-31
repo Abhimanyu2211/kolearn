@@ -1,0 +1,81 @@
+Page,Section,Subsection,Title,Description,Image idea,Buttons,Styling guideline,Hyperlink,Complete text
+Home,Hero,,Run Your Entire Business on One Agile Platform,"Koristu unifies manufacturing, CRM, finance, HR & more into one cloud suite so your teams work from a single source of truth.",Illustration of unified dashboard with interâ connecting module icons,Start Free Trial | Book Demo,"Fullâ height hero, brand gradient (#1A237Eâ†’#3949AB), bold headline 48px, supporting text 20px, CTA buttons 16px filled & outlined.","Start Free Trialâ†’/signup, Book Demoâ†’/demo","Meet **Koristu**â€”an AIâ ready, ERPNextâ powered platform that centralises every core function of your enterprise.
+Eliminate information silos, automate labourâ intensive tasks and gain realâ time visibility across operationsâ€”all without hefty upfront costs.
+Scale confidently from 5 to 5,000 users on the same secure cloud infrastructure."
+Home,Social Proof,,Trusted by forwardâ thinking manufacturers & service leaders,Logos of emblematic customers and independent review badges reveal social credibility.,Row of 68 grayscale customer logos + G2 4.6/5 badge,,"Muted background (#F5F7FA). Logos in greyscale 120px height, evenly spaced, fadeâ in animation.",,"Join enterprises across **automotive parts, precision engineering, and consumer goods** industries already accelerating growth with Koristu."
+Home,Benefits Overview,Grid,Why businesses choose Koristu,Fourâ up grid highlighting the biggest user outcomes.,Minimalist line icons for each benefit,,"4â column grid, icon in circular accent (#3949AB10), headline 20px, text 16px; subtle boxâ shadow on hover.",," **40% faster orderâ toâ cash** cycle
+ **99.5% inventory accuracy** through realâ time stock ledger
+ **30% lower HR admin overhead** via selfâ service portals
+ **Unified analytics** enable dataâ driven decisions across the board."
+Home,Modules Snapshot,Carousel,A module for every workflow,Scrollable cards that briefly introduce each Koristu module.,"Screenshot thumbnails per module (Manufacturing floorboard, CRM pipeline, HR payslip, etc.)",,Horizontal scroll (snap) of card components; each card 320Ã—380; darkâ onâ light theme.,,"From **Production Planning** to **Employee Onboarding**, configure only the modules you need and activate more as you growâ€”no reâ implementation required."
+Home,How It Works,,3 steps to go live in weeksâ€”not months,Timeline style explaining onboarding process.,Step icons 1â 2â 3 with arrows,,Vertical stepped timeline; accent colour #FFB300 for markers.,,"1. **Discover**  We map your existing processes and craft a gapâ fit blueprint.
+2. **Configure**  Our consultants tailor Koristu with noâ code tools & data import scripts.
+3. **Scale**  Train your team, monitor KPIs, and iterate using continuous improvement sprints."
+Home,Integrations,,Connect Koristu with your favourite apps,"Show logos of 3rdâ party tools (WhatsApp, Tally, Shopify, Zoom, etc.)",Grid of integration partner logos,,Responsive logo grid; subtle hover lift.,,Outâ ofâ theâ box REST & GraphQL APIs plus preâ built connectors ensure Koristu slots neatly into your current tech stack.
+Home,Testimonials,Slider,Results our customers talk about,Quote slider cycling through success stories.,Portrait image of customer + quote,,"Slider with autoâ play 6s, pause on hover, fontâ style italic for quote, author bold.",,"""Koristu cut our production scheduling time from 6 hours to 30 minutes and gave management a 360Â° view of our margins."" â€” **Arun Sharma, COO, PrecisionFab**"
+Home,Pricing Teaser,,"Transparent, predictable pricing",Short blurb linking to pricing page.,Price tag icon,See Plans,"Centerâ aligned block on coloured background #1A237E, white text.",See Plansâ†’/pricing,Start small with just the modules you need and upgrade any time as your team expands.
+Home,FAQ,Accordion,Frequently asked questions,Expandable accordion list of common queries.,,,"Twoâ column accordion, question bold 18px, answer 16px, plus/minus icon rightâ aligned.",," **Is training included?** Yesâ€”every subscription includes live onboarding sessions.
+ **Is my data secure?** We host on ISOâ 27001 certified data centres with daily encrypted backups.
+ **Do I need coding skills?** No, our lowâ code configurator handles 95% of use cases."
+Home,CTA,,Ready to see Koristu in action?,Final persuasive block before footer.,Background image of team analysing dashboard,Start Free Trial | Book Demo,Diagonal split background (#3949AB left â†’ #1A237E right) with white text; elevate buttons.,"Start Free Trialâ†’/signup, Book Demoâ†’/demo",Experience the power of unified operations for yourselfâ€”no credit card needed.
+Solutions,Hero,,Modules that mirror your realâ world processes,Introduce range of Koristu modules with emphasis on benefits.,Collage of module UIs,,"Hero height 600px, bold headline 42px.",,"Pick and choose exactly what you needâ€”from robust **Manufacturing Execution** to **Smart CRM**, every Koristu module works seamlessly together."
+Solutions,Module Cards,Manufacturing,Manufacturing,Orchestrate production from BOM to dispatch,UI screenshot for Manufacturing,Learn More,"Card layout 360Ã—400, shadow on hover, icon topâ centre.",Learn Moreâ†’/manufacturing,"**Manufacturing**: Orchestrate production from BOM to dispatch. Click to discover detailed capabilities, KPIs delivered and customer success stories."
+Solutions,Module Cards,CRM & Sales,CRM & Sales,Win more deals with a 360Â° customer view,UI screenshot for CRM & Sales,Learn More,"Card layout 360Ã—400, shadow on hover, icon topâ centre.",Learn Moreâ†’/crm-sales,"**CRM & Sales**: Win more deals with a 360Â° customer view. Click to discover detailed capabilities, KPIs delivered and customer success stories."
+Solutions,Module Cards,Purchase & Supplier Management,Purchase & Supplier Management,Source smarter and cut procurement cycle times,UI screenshot for Purchase & Supplier Management,Learn More,"Card layout 360Ã—400, shadow on hover, icon topâ centre.",Learn Moreâ†’/purchase-supplier-management,"**Purchase & Supplier Management**: Source smarter and cut procurement cycle times. Click to discover detailed capabilities, KPIs delivered and customer success stories."
+Solutions,Module Cards,Inventory & Warehouse,Inventory & Warehouse,Keep stock accurate and reduce carrying costs,UI screenshot for Inventory & Warehouse,Learn More,"Card layout 360Ã—400, shadow on hover, icon topâ centre.",Learn Moreâ†’/inventory-warehouse,"**Inventory & Warehouse**: Keep stock accurate and reduce carrying costs. Click to discover detailed capabilities, KPIs delivered and customer success stories."
+Solutions,Module Cards,Accounting & Finance,Accounting & Finance,Close books faster with realâ time ledgers,UI screenshot for Accounting & Finance,Learn More,"Card layout 360Ã—400, shadow on hover, icon topâ centre.",Learn Moreâ†’/accounting-finance,"**Accounting & Finance**: Close books faster with realâ time ledgers. Click to discover detailed capabilities, KPIs delivered and customer success stories."
+Solutions,Module Cards,HR & Payroll,HR & Payroll,Empower staff with selfâ service portals,UI screenshot for HR & Payroll,Learn More,"Card layout 360Ã—400, shadow on hover, icon topâ centre.",Learn Moreâ†’/hr-payroll,"**HR & Payroll**: Empower staff with selfâ service portals. Click to discover detailed capabilities, KPIs delivered and customer success stories."
+Solutions,Module Cards,Project Management,Project Management,"Track milestones, resources and profitability",UI screenshot for Project Management,Learn More,"Card layout 360Ã—400, shadow on hover, icon topâ centre.",Learn Moreâ†’/project-management,"**Project Management**: Track milestones, resources and profitability. Click to discover detailed capabilities, KPIs delivered and customer success stories."
+Solutions,Module Cards,Training & Support,Training & Support,Continuous enablement from certified experts,UI screenshot for Training & Support,Learn More,"Card layout 360Ã—400, shadow on hover, icon topâ centre.",Learn Moreâ†’/training-support,"**Training & Support**: Continuous enablement from certified experts. Click to discover detailed capabilities, KPIs delivered and customer success stories."
+Manufacturing Module,Hero,,Modernise your shop floor with Koristu Manufacturing,Benefitâ focused hero for manufacturing module.,Photo of smart factory with overlay of tablet displaying dashboard,Start Free Trial | Talk to Expert,"Split hero: dark overlay photo left, headline right.","Start Free Trialâ†’/signup?module=manufacturing, Talk to Expertâ†’/contact","Gain realâ time visibility from **BOM** versioning to final goods dispatch. Automate job cards, balance work centres, and capture machine data to boost OEE by up to 20%."
+Manufacturing Module,Pain Points,,Common manufacturing challenges we solve,Bullet list of pains mapped to solutions.,"Icon list (stopwatch, wastage bin, clipboard)",,"Twoâ column grid, left icons, right text; underline on hover.",," Unreliable production schedules
+ Excess WIP inventory
+ Paperâ based quality checks
+ Disconnected cost tracking"
+Manufacturing Module,Features & Benefits,Table,Features that drive measurable results,Sideâ byâ side table of feature vs benefit.,,Request Demo,"Striped table, alternating row colour #F9FAFB.",Request Demoâ†’/demo?module=manufacturing,"| Feature | Benefit |
+|---|---|
+| Production Planning | Align capacity with demand automatically |
+| Work Order Tracking | Live status at each workstation |
+| Quality Inspection | Pass/fail capture with photo evidence |
+| Material Requirement Planning (MRP) | Zero stockâ outs, lower carrying cost |"
+Manufacturing Module,Workflow Infographic,,From sales order to finished goods  visualised,Vertical infographic mapping manufacturing workflow.,Custom vector infographic,,"Fullâ width infographic, light background, subtle drop shadow.",,Illustrates how Koristu automates every stage: Sales Order â†’ BOM â†’ Work Order â†’ Production â†’ Quality â†’ Delivery.
+Manufacturing Module,Case Study,,How Suryatech reduced lead time by 32%,Side panel with metrics and narrative.,Photo of Suryatech plant manager,Read Full Story,Card on contrasting background #ECEFF1.,Read Full Storyâ†’/caseâ studies/suryatech,"**Challenge**: Frequent delays due to manual scheduling.
+**Solution**: Implemented Koristu Manufacturing with automated workâ order routing.
+**Outcome**: Lead time fell from 15 to 10 days; onâ time delivery rose to 96%."
+Manufacturing Module,CTA,,Build a smarter factory today,Encourage visitors to trial module.,,Start Free Trial | Book Implementation Workshop,"Centred text, dark brand background #1A237E, white buttons.","Start Free Trialâ†’/signup, Book Implementation Workshopâ†’/contact",Koristu scales from prototype batches to multiâ plant enterprises with zero perâ plant licence fees.
+Pricing,Hero,,Simple pricing that scales with you,Headline emphasising affordability.,Pricing illustration,,"Hero 450px height, gradient background #3949ABâ†’#5C6BC0.",,No hidden fees or longâ term lockâ insâ€”just predictable monthly subscriptions.
+Pricing,Plan Table,,Choose the plan that fits your team,"Threeâ column plan comparison (Essential, Growth, Enterprise).",,Start Free Trial,"Pricing table with highlighted 'Growth' plan, toggle monthly/annual.",Start Free Trialâ†’/signup,"Essential  â‚¹1,999/user/mo  core CRM, Finance
+Growth  â‚¹3,999/user/mo  all modules, email support
+Enterprise  Custom  dedicated CSM, priority SLA."
+Pricing,Addâ Ons,,Optional addâ ons,"List of extra services such as onâ prem deployment, advanced analytics pack.",,,Twoâ column list with icon bullets.,," Premium Support (+â‚¹999/user/mo)
+ AI Demand Forecasting (+â‚¹15,000/org/mo)
+ Onâ site training workshops (custom quote)"
+Pricing,FAQ,,Pricing FAQ,Answers to common billing questions.,,,Accordion component.,," **What if I add users midâ cycle?** Youâ€™ll be prorated.
+ **Can I selfâ host?** Yesâ€”contact sales for perpetual licence."
+Pricing,CTA,,Start transforming your operations,,,Start Free Trial | Talk to Sales,"Centered, large buttons 200px width.","Start Free Trialâ†’/signup, Talk to Salesâ†’/contact",Experience every Koristu module free for 30 days.
+Industries,Hero,,Tailored solutions for your industry,,Industry collage,,Hero 500px with overlay text.,,Manufacturing  Retail  Services  Distribution
+Industries,Industry Cards,Discrete Manufacturing,Discrete Manufacturing,Optimise BOMâ driven production lines,Industry photo Discrete Manufacturing,Learn More,Masonry grid 3â columns.,Learn Moreâ†’/industries/discrete-manufacturing,Koristu adapts to discrete manufacturing nuances with configurable document types and validation rules.
+Industries,Industry Cards,Food & Beverage,Food & Beverage,Ensure batch traceability and compliance,Industry photo Food & Beverage,Learn More,Masonry grid 3â columns.,Learn Moreâ†’/industries/food-beverage,Koristu adapts to food & beverage nuances with configurable document types and validation rules.
+Industries,Industry Cards,Furniture & Fixtures,Furniture & Fixtures,Handle makeâ toâ order workflows,Industry photo Furniture & Fixtures,Learn More,Masonry grid 3â columns.,Learn Moreâ†’/industries/furniture-fixtures,Koristu adapts to furniture & fixtures nuances with configurable document types and validation rules.
+Industries,Industry Cards,Electronics,Electronics,Synchronise multiâ level assemblies,Industry photo Electronics,Learn More,Masonry grid 3â columns.,Learn Moreâ†’/industries/electronics,Koristu adapts to electronics nuances with configurable document types and validation rules.
+Industries,Industry Cards,Professional Services,Professional Services,"Track projects, timeâ sheets and billing",Industry photo Professional Services,Learn More,Masonry grid 3â columns.,Learn Moreâ†’/industries/professional-services,Koristu adapts to professional services nuances with configurable document types and validation rules.
+About,Hero,,Empowering businesses to focus on what matters,Mission statement hero.,Team collaborating in modern office,,"Hero 450px, neutral background.",,We build software that handles the heavy lifting so your people can focus on innovation and customer delight.
+About,Timeline,,Our journey,Key milestones from inception to present.,Timeline graphic,,Vertical timeline component.,,"2021  Koristu founded
+2023  First 100 customers
+2024  ISOâ 27001 certified
+2025  Launch AI Insights"
+About,Values,Grid,Values that drive us,,Icon grid for values,,"Grid 3â up, icon in circle.",," **Customer Obsession**  We succeed when our customers scale.
+ **Integrity**  Transparent pricing, transparent code.
+ **Continuous Improvement**  Weekly releases and feedback loops."
+About,Team,,Leadership team,,Portraits of founders,,Fourâ card grid with hover overlay.,,"Brief bios of CEO, CTO, Head of Success, Lead Architect."
+About,CTA,,Join our growing community,,Background of office culture,View Careers | Contact Us,"Centered, light background.","View Careersâ†’/careers, Contact Usâ†’/contact",Weâ€™re always looking for passionate problemâ solvers who love openâ source.
+Contact,Hero,,Weâ€™re here to help,,Illustration of customer support,,Hero with wave separator bottom.,,Reach us via the form below or call +91â 80â 1234â 5678.
+Contact,Form,,Get in touch,"Name, email, phone, message form.",,Submit,"Twoâ column layout: form left, office map right.",Submitâ†’POST /api/contact,Our response time: < 24 business hours.
+Contact,Offices,,Our offices,,Map with location pins,,Grey background panel.,," Bengaluru HQ
+ Pune Development Centre
+ Remote consultants across 5 time zones"
+Support & Training,Hero,,Expert help at every stage,,"Collage of webinar, documentation, chat",,Hero with subtle pattern background.,,"Koristu Academy, 24Ã—7 chat, dedicated CSM for Enterprise plans."
+Support & Training,Offerings,Tabs,Choose your learning path,Tab component: Docs | Webinars | Certification,,,Tabs with underline indicator.,,"Docs  stepâ byâ step articles.
+Webinars  live sessions weekly.
+Certification  prove your expertise and unlock partner perks."
+Support & Training,CTA,,Need personalised onboarding?,,,Book Workshop,"Centered box, accent colour #FFB300.",Book Workshopâ†’/demo,Our consultants design a 4â week rollout plan tailored to your processes.
